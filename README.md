@@ -1,33 +1,55 @@
-BENNETT UNIVERSITY
+BENNETT UNIVERSITY 
+
 School of Computer Science Engineering and Technology
+
 Computational Thinking and Programming
+
 Course Code: 2026CSAE100
 
 PYTHON PROJECT REPORT (MILESTONE 2)
+
 SMART STUDY PLANNER
+
 A Python-based study scheduling and allocation system integrating Experiential Learning Activities (3 to 7)
 
 
 Student Name	Divyam Shubh
+
 Enrollment Number	S26CSEU0365
+
 Batch / Section	90/S-45
+
 Team Member 2	Garvit Karnatak / S26CSEU0297
+
 Team Member 3	Vedansh Bensla / S26CSEU0163
+
 
 Academic Year: 2026-27
 
- 1 PROBLEM STATEMENT
+1 PROBLEM STATEMENT
+
 Students often find it difficult to organize their study time before examinations. When several subjects have different exam dates, difficulty levels, priorities, and limited daily study hours, manually preparing a balanced timetable can become confusing and time-consuming. The problem is especially relevant to students who need to distribute limited available study hours across multiple subjects while giving appropriate attention to subjects that are more difficult or have an earlier examination.
+
 The Smart Study Planner is designed as a Python-based solution to this practical scheduling problem. It accepts subject details, exam dates, difficulty or priority information, and available study time. It then applies simple scheduling rules to allocate study time and produce a daily or weekly timetable. The system also considers scheduling conflicts and can move a task to another available slot.
+
 Intended Users
+
 The intended users are students preparing for examinations who want a structured way to organize their available study hours.
+
 2 PROJECT OBJECTIVES
+
 1. Allow users to enter subjects, examination dates, difficulty levels or priorities, and available study hours.
+
 2. Allocate study time across subjects using simple, understandable scheduling rules.
+
 3. Give greater consideration to subjects that are more difficult or have an examination approaching.
+
 4. Detect scheduling conflicts and move affected study tasks to suitable available slots.
+
 5. Generate a clear daily or weekly timetable that can be displayed and saved for later use.
+
 3 EXPERIENTIAL LEARNING ACTIVITY 3: PROBLEM DECOMPOSITION WORKSHOP
+
 As part of Experiential Learning Activity 3, the complex real-world problem of student examination study planning was broken down into manageable sub-problems, functional modules, and isolated Python functions. This decomposition ensures modularity, testability, and clean separation of concerns in the Smart Study Planner.
 Sub-Problems and Functional Mapping
 Sub-Problem	Functional Module	Python Function / Implementation
