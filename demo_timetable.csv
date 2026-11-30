@@ -1,0 +1,24 @@
+Date,Day,Subject,Start Time,End Time,Duration (h),Session Type
+2026-11-23,Monday,Mathematics,09:00,11:00,2.0,Study
+2026-11-23,Monday,Computer Science,11:15,13:15,2.0,Study
+2026-11-23,Monday,Physics,13:30,15:30,2.0,Study
+2026-11-23,Monday,Chemistry,15:45,17:45,2.0,Study
+2026-11-23,Monday,English,18:00,20:00,2.0,Study
+2026-11-24,Tuesday,Mathematics,09:00,11:00,2.0,Study
+2026-11-24,Tuesday,Computer Science,11:15,13:15,2.0,Study
+2026-11-24,Tuesday,Physics,13:30,15:30,2.0,Study
+2026-11-24,Tuesday,Chemistry,15:45,17:45,2.0,Study
+2026-11-24,Tuesday,English,18:00,20:00,2.0,Study
+2026-11-25,Wednesday,Mathematics,09:00,11:00,2.0,Study
+2026-11-25,Wednesday,Computer Science,11:15,13:15,2.0,Study
+2026-11-25,Wednesday,Physics,13:30,15:30,2.0,Study
+2026-11-25,Wednesday,Chemistry,15:45,17:45,2.0,Study
+2026-11-25,Wednesday,English,18:00,19:00,1.0,Study
+2026-11-26,Thursday,Mathematics,09:00,11:00,2.0,Study
+2026-11-26,Thursday,Computer Science,11:15,13:15,2.0,Study
+2026-11-26,Thursday,Physics,13:30,15:30,2.0,Study
+2026-11-26,Thursday,Chemistry,15:45,17:45,2.0,Study
+2026-11-27,Friday,Mathematics,09:00,11:00,2.0,Study
+2026-11-27,Friday,Computer Science,11:15,13:15,2.0,Study
+2026-11-27,Friday,Physics,13:30,15:30,2.0,Study
+2026-11-28,Saturday,Mathematics,09:00,11:00,2.0,Study
