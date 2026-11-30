@@ -51,6 +51,7 @@ The intended users are students preparing for examinations who want a structured
 3 EXPERIENTIAL LEARNING ACTIVITY 3: PROBLEM DECOMPOSITION WORKSHOP
 
 As part of Experiential Learning Activity 3, the complex real-world problem of student examination study planning was broken down into manageable sub-problems, functional modules, and isolated Python functions. This decomposition ensures modularity, testability, and clean separation of concerns in the Smart Study Planner.
+
 Sub-Problems and Functional Mapping
 Sub-Problem	Functional Module	Python Function / Implementation
 1. Data Acquisition & User Input	Input Collection Module	input_subjects(), input_study_schedule() with validation helpers (get_positive_int, get_valid_date, get_difficulty).
@@ -60,25 +61,45 @@ Sub-Problem	Functional Module	Python Function / Implementation
 5. Presentation & Data Persistence	Output & Storage Module	generate_timetable(), display_timetable(), export_to_csv(), export_to_txt(), save_subjects_to_csv().
 
 By decoupling data entry from priority calculation and scheduling logic, each sub-problem can be developed, tested, and debugged independently before system integration.
+
 4 EXPERIENTIAL LEARNING ACTIVITY 4: CARD SORTING ACTIVITY
+
 Experiential Learning Activity 4 was conducted to organize information architecture, user inputs, business processes, and system modules. Through card sorting with team members, alternative algorithmic and architectural approaches were evaluated and justified.
+
 Card Sorting Categories & Information Architecture
+
 •	Category 1 - User Input Cards: Subject Name, Exam Date, Difficulty Level (1-5), Total Hours Needed, Daily Study Start Hour, Daily Study End Hour.
+
 •	Category 2 - Computation & Logic Cards: Proximity Scoring, Difficulty Weighting, Proportional Allocation, Conflict Detection, Slot Rescheduling.
+
 •	Category 3 - Output & Persistence Cards: Daily Timetable Display, Subject Summary, CSV Export, TXT Export, Subject Backup.
+
 Algorithmic Comparison & Justification
+
 During the card sorting and design evaluation phase, two alternative algorithmic approaches were compared for study time allocation:
+
 Algorithmic Approach	Pros & Cons	Architectural Decision
+
 Approach A: Strict Round-Robin (Equal Time)	Pros: Simple to implement. Cons: Ignores exam proximity and subject difficulty, leading to poor prep for hard/urgent exams.	Rejected -- Fails to meet requirement for intelligent prioritization.
+
 Approach B: Priority-Weighted Proportional Allocation with Conflict Resolution	Pros: Dynamically weights urgency and difficulty, ensures all subjects get covered while prioritizing urgent ones, resolves schedule overlaps. Cons: Requires structured state tracking.	Selected -- Perfectly aligns with project objectives, computational feature requirement, and real-world usefulness.
+
 5 EXPERIENTIAL LEARNING ACTIVITY 5: DECISION TREE DESIGN
+
 Experiential Learning Activity 5 focuses on developing logical decision-making workflows using nested conditions, control structures, and corresponding flowchart diagrams.
+
 Decision-Making Workflows in Smart Study Planner
+
 •	1. Input Validation Workflow: IF input is numeric AND within valid range (e.g. 1-5 for difficulty), accept input; ELSE display validation error and re-prompt user.
+
 •	2. Priority Calculation Workflow: IF days_until_exam <= 0, assign max proximity score; ELSE calculate normalized urgency score based on remaining days.
+
 •	3. Time Allocation Workflow: WHILE remaining_hours > 0 AND days_IC < max_days: IF current_hour + duration <= study_end_hour, allocate session; ELSE move to next day.
+
 •	4. Conflict Resolution Workflow: IF session1.end_hour > session2.start_hour: detect conflict, find next available gap on same day or next day, and update session start time/date.
+
 Control Flow & Decision Flowchart
+
 START
   │
   ├──► Read Subject Inputs & Study Window
